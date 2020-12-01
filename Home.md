@@ -19,6 +19,6 @@
 
 #### 5) If encounters "map_builder.lua" not found error
 - Copy all the configuration files(map_builder.lua) from cartographer into the configuration_files folder for cartographer_ros and cartographer_mir
-- Build again
+- Build again: $catkin_make_isolated --install --use-ninja
 
 
