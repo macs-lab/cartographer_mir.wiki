@@ -8,7 +8,7 @@
 - Launch mir driver: roslaunch mir_driver mir.launch
 - Login into mir.com for manual control
 - (cd into your bagfile folder): rosbag record -a
-- Move robot around
+- Move robot around, try to cover as many area as possible
 - Ctrl+C to stop and save the bag file
 
 #### 3) Validate the bag file
