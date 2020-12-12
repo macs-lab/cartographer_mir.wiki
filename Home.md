@@ -13,6 +13,7 @@
 
 #### 3) Validate the bag file
 - (inside bagfile folder): $ cartographer_rosbag_validate -bag_filename BAG FILE NAME
+
 e.g., 2020-11-23-17-19-41.bag 
 
 #### 4) Generates map
