@@ -18,7 +18,7 @@
 - Example of BAG_FILE_NAME e.g., 2020-11-23-17-19-41.bag 
 
 #### 4) Generates map
-- $ roslaunch cartographer_mir offline_mir_100_rviz.launch bag_filenames:=PATH TO BAG FILES
+- $ roslaunch cartographer_mir offline_mir_100_rviz.launch bag_filenames:=PATH_TO_BAG_FILES
 
 #### 5) If encounters "map_builder.lua" not found error
 - Copy all the configuration files(map_builder.lua) from cartographer into the configuration_files folder for cartographer_ros and cartographer_mir
