@@ -12,9 +12,10 @@
 - Ctrl+C to stop and save the bag file
 
 #### 3) Validate the bag file
-- (inside bagfile folder): $ cartographer_rosbag_validate -bag_filename BAG FILE NAME
+- cd BAGFILE_FOLDER
+- $ cartographer_rosbag_validate -bag_filename BAG_FILE_NAME
 
-- BAG FILE NAME e.g., 2020-11-23-17-19-41.bag 
+- Example of BAG_FILE_NAME e.g., 2020-11-23-17-19-41.bag 
 
 #### 4) Generates map
 - $ roslaunch cartographer_mir offline_mir_100_rviz.launch bag_filenames:=PATH TO BAG FILES
